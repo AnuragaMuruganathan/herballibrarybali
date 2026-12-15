@@ -1,0 +1,898 @@
+[
+ {
+  "slug": "breakfast",
+  "short": "Breakfast",
+  "title": "Breakfast",
+  "dishes": [
+   {
+    "id": "breakfast-egg-traordinary",
+    "name": "Egg-traordinary",
+    "desc": "Served with roasted herb pesto potatoes, cheese tomato, homemade baked beans, side salad & toast",
+    "price": 65000,
+    "img": "EGG-TRAORDINARY.webp"
+   },
+   {
+    "id": "breakfast-tempe-benedict",
+    "name": "Tempe Benedict",
+    "desc": "Poached eggs, soybean cake, sautéed moringa, grilled tomato & special cheesy Hollandaise sauce",
+    "price": 59000,
+    "img": "Tempe-Benedict-1.webp"
+   },
+   {
+    "id": "breakfast-garden-glow-bowl",
+    "name": "Garden Glow Bowl",
+    "desc": "Beetroot hummus, diced avocado, poached egg, house salad with basil oil, edamame, sourdough, sliced baby red radish & vegan Parmesan cheese",
+    "price": 65000,
+    "img": "GARDEN-GLOW-BOWL.webp"
+   },
+   {
+    "id": "breakfast-ubudrritos",
+    "name": "Ubud’rritos",
+    "desc": "Scrambled eggs, red beans, sweet corn, coriander, avocado guacamole, tomato salsa & al fresco salad",
+    "price": 63000,
+    "img": "UBUDRRITOS.webp"
+   },
+   {
+    "id": "breakfast-super-berry-smoothies",
+    "name": "Super Berry Smoothies",
+    "desc": "Mixed berries & banana-based smoothie topped with homemade granola",
+    "price": 67000,
+    "img": "SUPER-BERRY-SMOOTHIES.webp"
+   },
+   {
+    "id": "breakfast-mana-smoothies",
+    "name": "Mana Smoothies",
+    "desc": "Mango & banana-based smoothie topped with granola & tropical fruits",
+    "price": 57000,
+    "img": "MANA-SMOOTHIE-.webp"
+   },
+   {
+    "id": "breakfast-french-basic-breakfast",
+    "name": "French Basic Breakfast",
+    "desc": "Fresh fruits, plain croissant, pain au chocolate, or raisin Danish served with jam & butter",
+    "price": 67000,
+    "img": "FRENCH-BASIC-BREAKFAST.webp"
+   },
+   {
+    "id": "breakfast-bali-kiss-waffle",
+    "name": "Bali Kiss Waffle",
+    "desc": "Tropical fruits, homemade granola, apple palm sugar syrup & vegan butter",
+    "price": 59000,
+    "img": "BALI-KISS-WAFFLE.webp"
+   },
+   {
+    "id": "breakfast-curry-for-care",
+    "name": "Curry for Care",
+    "desc": "Braised mixed vegetables, young jackfruit, tofu, tempeh, yellow coconut sauce & steamed rice",
+    "price": 57000,
+    "img": "CURRY-FOR-CARE.webp"
+   },
+   {
+    "id": "breakfast-bali-big-brekky",
+    "name": "Bali Big Brekky",
+    "desc": "Fragrant steamed yellow rice, corn fritter, local vegetable salad, jackfruit rendang, sweet tempeh, chili eggplant & sambal",
+    "price": 57000,
+    "img": "BALI-BIG-BREKKY.webp"
+   },
+   {
+    "id": "breakfast-mie-goreng-kampung",
+    "name": "Mie Goreng Kampung",
+    "desc": "Traditional wok-fried egg noodles, sunny-side-up egg, chicken satay & condiments",
+    "price": 56000,
+    "img": "MIE-GORENG-KAMPUNG.webp"
+   },
+   {
+    "id": "breakfast-herb-lover-rice",
+    "name": "Herb Lover Rice",
+    "desc": "Traditional wok-fried rice, sunny-side-up egg, chicken satay & condiments",
+    "price": 56000,
+    "img": "HERB-LOVER-RICE.webp"
+   },
+   {
+    "id": "breakfast-ubud-sunrise-sandwich",
+    "name": "Ubud Sunrise Sandwich",
+    "desc": "Toasted brown bread, herb pesto, garbanzo bean patties, grilled eggplant, tomato, zucchini & side salad",
+    "price": 57000,
+    "img": "UBUD-SUNRISE-SANDWICH.webp"
+   },
+   {
+    "id": "breakfast-nourish-shine",
+    "name": "Nourish & Shine",
+    "desc": "Carrot hummus, mixed lettuce, herbs, mushrooms, confit cherry tomatoes, vegan cheese, crunchy nuts & sourdough bread",
+    "price": 68000,
+    "img": "NOURISH-SHINE.webp"
+   },
+   {
+    "id": "breakfast-croissant-truffle",
+    "name": "Croissant Truffle",
+    "desc": "Stuffed croissant with prawn scrambled eggs, chicken meatballs, tomato, mixed salad, sauerkraut, garnished with lemon & coriander",
+    "price": 69000,
+    "img": "CROISSANT-TRUFFLE.webp"
+   },
+   {
+    "id": "breakfast-hip-hip-french-toast",
+    "name": "Hip Hip French Toast",
+    "desc": "Brioche bread, cinnamon granola, berry compote, caramelized green banana & vegan ice cream",
+    "price": 65000,
+    "img": "HIP-HIP-FRENCH-TOAST.webp"
+   },
+   {
+    "id": "breakfast-sexy-smashed-avocado",
+    "name": "Sexy Smashed Avocado",
+    "desc": "Sourdough, vegan butter, smashed avocado, lime, vegan cheese & side salad",
+    "price": 64000,
+    "img": "SEXY-SMASHED-AVOCADO.webp"
+   },
+   {
+    "id": "breakfast-vegan-omelet",
+    "name": "Vegan Omelet",
+    "desc": "Tofu chickpeas omelet, sautéed spinach, mushroom, tomatoes, red bean, sourdough",
+    "price": 60000,
+    "img": "VEGAN-OMELET.webp"
+   },
+   {
+    "id": "breakfast-moringa-tofu-scramble",
+    "name": "Moringa Tofu Scramble",
+    "desc": "Tofu moringa scramble, chickpea curry, sourdough, mixed greens, herbs & avocado",
+    "price": 62000,
+    "img": "MORINGA-TOFU-SCRAMBLE.webp"
+   },
+   {
+    "id": "breakfast-exquisite-pancake",
+    "name": "Exquisite Pancake",
+    "desc": "Delicate house pancakes, berry coulis, granola, vegan vanilla ice cream & custard",
+    "price": 62000,
+    "img": "EXQUISITE-PANCAKE.webp"
+   },
+   {
+    "id": "breakfast-coconut-pancake",
+    "name": "Coconut Pancake",
+    "desc": "Local coconut pancakes, palm sugar syrup & fruit salad",
+    "price": 54000,
+    "img": "Coconut-Pancake-Breakfast.webp"
+   },
+   {
+    "id": "breakfast-red-gem-chia-mania",
+    "name": "Red Gem Chia Mania",
+    "desc": "Soft sweet coconut chia, dragon fruit, banana, apple & palm sugar nectar syrup",
+    "price": 60000,
+    "img": "RED-GEM-CHIA-MANIA.webp"
+   }
+  ]
+ },
+ {
+  "slug": "lite-bites",
+  "short": "Lite Bites",
+  "title": "Lite Bites",
+  "dishes": [
+   {
+    "id": "lite-bites-chicken-tacos",
+    "name": "Chicken Tacos",
+    "desc": "Tortilla with chicken, mozzarella cheese, guacamole, tomato salsa garnished with coriander leaf & sliced lime",
+    "price": 60000,
+    "img": "CHICKEN-TACOS.webp"
+   },
+   {
+    "id": "lite-bites-chicken-quesadillas",
+    "name": "Chicken Quesadillas",
+    "desc": "Chicken, mozzarella cheese, guacamole, tomato salsa in a flour tortilla",
+    "price": 62000,
+    "img": "CHICKEN-QUESADILLAS.webp"
+   },
+   {
+    "id": "lite-bites-prawns-avocado-salsa",
+    "name": "Prawns Avocado Salsa",
+    "desc": "Prawns, avocado, red capsicum, tomato salsa served with lemon vinaigrette dressing",
+    "price": 60000,
+    "img": "PRAWNS-AVOCADO-SALSA.webp"
+   },
+   {
+    "id": "lite-bites-tofu-gyoza",
+    "name": "Tofu Gyoza",
+    "desc": "Mashed tofu marinated with homemade herbs & spices wrapped in gyoza wrap served with peanut sauce",
+    "price": 55000,
+    "img": "TOFU-GYOZA.webp"
+   },
+   {
+    "id": "lite-bites-vietnamese-rolls",
+    "name": "Vietnamese Rolls",
+    "desc": "Tomato, cucumber, red capsicum, coriander, rolls with rice paper served with vinaigrette dressing. Choose prawns, tuna, barramundi, chicken or vegetables",
+    "price": 50000,
+    "img": "VIETNAMEASE-ROLLS.webp"
+   },
+   {
+    "id": "lite-bites-grilled-fish-cake",
+    "name": "Grilled Fish Cake",
+    "desc": "Fish cake wrapped in banana leaf served with peanut sauce",
+    "price": 54000,
+    "img": "PUSION-FISH-WRAPS.webp"
+   },
+   {
+    "id": "lite-bites-maxcetta",
+    "name": "Maxcetta",
+    "desc": "Baguette, guacamole, mixed lettuce, coriander leaf, tomato salsa, sour cream, balsamic reduction",
+    "price": 55000,
+    "img": "MAXCETTA.webp"
+   },
+   {
+    "id": "lite-bites-bacon-zucchini",
+    "name": "Bacon Zucchini",
+    "desc": "Bacon zucchini, lettuce, tomatoes, mixed lettuce herbs, cashew vegan cheese",
+    "price": 52000,
+    "img": "BACON-ZUCCHINI.webp"
+   },
+   {
+    "id": "lite-bites-falafel-hummus",
+    "name": "Falafel & Hummus",
+    "desc": "Chickpeas falafel, hummus, mixed lettuce, herbs, served with vegan mint yoghurt dressing",
+    "price": 64000,
+    "img": "FALAFEL-HUMMUS.webp"
+   }
+  ]
+ },
+ {
+  "slug": "side-dishes",
+  "short": "Sides",
+  "title": "Side Dishes",
+  "dishes": [
+   {
+    "id": "side-dishes-green-broccoli",
+    "name": "Green Broccoli",
+    "desc": "Sautéed green broccoli in garlic & herbs",
+    "price": 39000,
+    "img": "GREEN-BROCCOLI.webp"
+   },
+   {
+    "id": "side-dishes-balsamic-zucchini",
+    "name": "Balsamic Zucchini",
+    "desc": "Grilled medallion zucchini in balsamic & basil",
+    "price": 39000,
+    "img": "BALSAMIC-ZUCCHINI.webp"
+   },
+   {
+    "id": "side-dishes-potato-chats",
+    "name": "Potato Chats",
+    "desc": "Roasted pressed baby potato, garlic, herb & salt",
+    "price": 45000,
+    "img": "POTATO-CHATS.webp"
+   }
+  ]
+ },
+ {
+  "slug": "salads",
+  "short": "Salads",
+  "title": "Coolest Salads, Dressed to Kill",
+  "dishes": [
+   {
+    "id": "salads-meanest-greenest",
+    "name": "Meanest, Greenest",
+    "desc": "Avocado, grilled broccoli, coriander turmeric cauliflower, kale, baby romaine, Frisee, spirulina nuts & seeds, green coriander, lemon tahini dressing",
+    "price": 80000,
+    "img": "MEANEST-GREENEST.webp"
+   },
+   {
+    "id": "salads-veggie-healthy-noodles-pad-thai",
+    "name": "Veggie Healthy Noodles Pad Thai",
+    "desc": "Raw vegetables salad, fresh young coconut & peanut chili lime dressing",
+    "price": 75000,
+    "img": "VEGGIE-NOODLES-PAD-THAI.webp"
+   },
+   {
+    "id": "salads-cinderella",
+    "name": "Cinderella",
+    "desc": "Mix green lettuces, grilled pumpkin, tomatoes, aubergine, baby potatoes, chili roasted cashews, served with honey mustard dressing",
+    "price": 80000,
+    "img": "Cinderella.webp"
+   },
+   {
+    "id": "salads-baba-ganoush",
+    "name": "Baba Ganoush",
+    "desc": "Smoky eggplant tahini purée, bread, tofu, hand-picked green herbs, dragon fruit, tomato cherry, mixed greens, toasted nut & forage herbs oil",
+    "price": 89000,
+    "img": "BABA-GANOUSH.webp"
+   },
+   {
+    "id": "salads-oceania-bowl",
+    "name": "Oceania Bowl",
+    "desc": "Seared tuna, wakame, button mushroom, cucumber, tomatoes, quinoa, mixed lettuce, mixed herbs, gomasio miso dressing",
+    "price": 105000,
+    "img": "OCEANIA-BOWL.webp"
+   },
+   {
+    "id": "salads-farm-bowl",
+    "name": "Farm Bowl",
+    "desc": "Seared chicken, herbs, lettuce, tomatoes, avocado, cucumber, sauerkraut, curry goji dressing",
+    "price": 95000,
+    "img": "Farm-Bowl.webp"
+   },
+   {
+    "id": "salads-nourish-salad",
+    "name": "Nourish Salad",
+    "desc": "Boiled broccoli, sweet potatoes, tomatoes, cucumber, marinated tempe, lettuce, tahini dressing",
+    "price": 85000,
+    "img": "Nourish-Salad.webp"
+   },
+   {
+    "id": "salads-falafel-bowl",
+    "name": "Falafel Bowl",
+    "desc": "Hummus, falafel, coleslaw, herbs, homemade corn tomato salsa, mix of lettuce, crunchy nut served with lemon",
+    "price": 95000,
+    "img": "Falafel-Bowl.webp"
+   }
+  ]
+ },
+ {
+  "slug": "soups",
+  "short": "Soups",
+  "title": "Soup Ooh Soup",
+  "dishes": [
+   {
+    "id": "soups-tangy-thai-bliss",
+    "name": "Tangy Thai Bliss",
+    "desc": "Hot & sour soup, mushroom, edamame, tofu tomato, bean sprout, red cabbage & coriander",
+    "price": 60000,
+    "img": "TOM-YUM.webp"
+   },
+   {
+    "id": "soups-pumpkin-soup",
+    "name": "Pumpkin Soup",
+    "desc": "Velvety yellow pumpkin, ginger & coconut milk",
+    "price": 60000,
+    "img": "Pumpkin-Soup.webp"
+   },
+   {
+    "id": "soups-moringa-superfood",
+    "name": "Moringa Superfood",
+    "desc": "Herbal Balinese moringa soup, grated coconut & sweet corn in Balinese spices",
+    "price": 62000,
+    "img": "MORINGA-SUPERFOOD.webp"
+   },
+   {
+    "id": "soups-miso-soup",
+    "name": "Miso Soup",
+    "desc": "Miso gravies, wakame, leek, tofu, mushroom",
+    "price": 58000,
+    "img": "Miso-Soup.webp"
+   },
+   {
+    "id": "soups-mushroom-cappuccino",
+    "name": "Mushroom Cappuccino",
+    "desc": "Creamy mushroom soup in a glass, garlic bread",
+    "price": 57000,
+    "img": "MUSHROOM-CAPPUCCINO.webp"
+   }
+  ]
+ },
+ {
+  "slug": "sandwiches",
+  "short": "Sandwiches",
+  "title": "The Art of Sandwiches",
+  "dishes": [
+   {
+    "id": "sandwiches-many-treasures-barger",
+    "name": "Many Treasures Bar’ger",
+    "desc": "Brioche bun burger with chicken patty, lettuce, tomatoes, cucumber pickles, mayo–yogurt herb dressing, and sautéed baby potatoes",
+    "price": 125000,
+    "img": "MANY-TREASURES-BARGER.webp"
+   },
+   {
+    "id": "sandwiches-ocean-barger",
+    "name": "Ocean Bar’ger",
+    "desc": "Barramundi steak burger with brioche bun, chili hummus, tomato, coleslaw, and sautéed baby potatoes",
+    "price": 140000,
+    "img": "OCEAN-BARGER.webp"
+   },
+   {
+    "id": "sandwiches-jungle-jack-barger",
+    "name": "Jungle Jack Bar’ger",
+    "desc": "Vegan burger bun with jackfruit garbanzo patty, lettuce, tomatoes, cucumber pickles, cashew soy dressing, and sautéed baby potatoes",
+    "price": 105000,
+    "img": "JUNGLE-JACK-BARGER.webp"
+   },
+   {
+    "id": "sandwiches-focaccia-chicken-sandwich",
+    "name": "Focaccia Chicken Sandwich",
+    "desc": "Focaccia bread with herbed yogurt mayonnaise and Mediterranean-marinated chicken, served with a fresh side salad",
+    "price": 125000,
+    "img": "FOCACCIA-CHICKEN-SANDWICH.webp"
+   },
+   {
+    "id": "sandwiches-the-unbelievable",
+    "name": "The Unbelievable",
+    "desc": "Grilled dark rye bread with shredded chili chicken, oozing parmesan and cheddar cheese, avocado, sweet and sour pickled strawberries, baby romaine, kale, and mixed herbs",
+    "price": 110000,
+    "img": "THE-UNBELIEVABLE.webp"
+   },
+   {
+    "id": "sandwiches-cheese-sambal",
+    "name": "Cheese Sambal",
+    "desc": "Oozing parmesan and cheddar cheese with mushrooms, spring onion, fresh herbs, shredded turmeric cauliflower, lemon basil, tomato sambal, and grilled tempeh slices in local spices",
+    "price": 95000,
+    "img": "CHEESE-SAMBAL.webp"
+   },
+   {
+    "id": "sandwiches-vegan-pizza",
+    "name": "Vegan Pizza",
+    "desc": "Coconut pizza base with tomato sauce, sautéed mushrooms, pimento, tomato, shredded jackfruit, and herbs",
+    "price": 99000,
+    "img": "VEGAN-PIZZA.webp"
+   },
+   {
+    "id": "sandwiches-tuna-sandwich",
+    "name": "Tuna Sandwich",
+    "desc": "Toasted dark rye bread with spiced mayonnaise and shredded tuna, served with a fresh side salad",
+    "price": 130000,
+    "img": "TUNA-SANDWICH.webp"
+   }
+  ]
+ },
+ {
+  "slug": "rice-noodles",
+  "short": "Rice & Noodles",
+  "title": "Rice & Noodles",
+  "dishes": [
+   {
+    "id": "rice-noodles-inamona-poke-bowl",
+    "name": "Inamona Poke Bowl",
+    "desc": "Seared tuna chunks, ginger garlic soy, edamame, vegetables rice, red cabbage, cucumber, tomato, avocado & teriyaki cashew mayo",
+    "price": 150000,
+    "img": "INAMONA-POKE-BOWL.webp"
+   },
+   {
+    "id": "rice-noodles-spaghetti-tuna-aglio-olio",
+    "name": "Spaghetti Tuna Aglio Olio",
+    "desc": "Pasta tossed with garlic, olive oil, chili, herbs, cheese & topped with grilled tuna loin",
+    "price": 140000,
+    "img": "SPAGHETTI-TUNA-AGLIO-OLIO.webp"
+   },
+   {
+    "id": "rice-noodles-grilled-protein-bowl",
+    "name": "Grilled Protein Bowl",
+    "desc": "Classic egg, buttered rice, soy teriyaki chicken, vegetables, tempe & chili yaki sauce",
+    "price": 120000,
+    "img": "Green-Protein-Bowl.webp"
+   },
+   {
+    "id": "rice-noodles-indonesia-nasi-kuning",
+    "name": "Indonesia Nasi Kuning",
+    "desc": "Yellow coconut rice, Balinese vegetables coconut salad, fermented soybean cake bacem, tofu parcel, red bean barigoule, terong balado, savory corn cake & tomato sambal condiment",
+    "price": 105000,
+    "img": "Indonesia-Nasi-Kuning.webp"
+   },
+   {
+    "id": "rice-noodles-nasi-goreng-be-bali",
+    "name": "Nasi Goreng Be Bali",
+    "desc": "Wok stir fried rice, Balinese spices, chicken redolent & condiment",
+    "price": 120000,
+    "img": "Nasi-Goreng-Be-Bal.webp"
+   },
+   {
+    "id": "rice-noodles-ramentic-special",
+    "name": "Ramentic Special",
+    "desc": "Rice noodles, yellow curry coconut broth with oriental herbs, mushroom, tomato, bean sprout tempe & nori sheet",
+    "price": 97000,
+    "img": "Ramentic-Special.webp"
+   },
+   {
+    "id": "rice-noodles-ubudian-favourite-rice-bowl",
+    "name": "Ubudian Favourite Rice Bowl",
+    "desc": "Fragrant herbal coconut rice, minced chicken ala madam, sweet tempe, sautéed vegetables, urab, jack fruit & mushroom sambal matah",
+    "price": 105000,
+    "img": "Ubudian-Favorite-Rice-Bowl.webp"
+   },
+   {
+    "id": "rice-noodles-creamy-cheese-chicken-pasta",
+    "name": "Creamy Cheese Chicken Pasta",
+    "desc": "House-made fresh fettuccine with mushrooms, garlic, and cherry tomatoes in our house-made cheese sauce, topped with seared Mediterranean-marinated chicken",
+    "price": 130000,
+    "img": "CREAMY-CHEESE-CHICKEN-PASTA.webp"
+   },
+   {
+    "id": "rice-noodles-seaside-herb-pasta",
+    "name": "Seaside Herb Pasta",
+    "desc": "House-made fresh fettuccine in a spiced yogurt butter sauce with cherry tomatoes, garlic, herbs, and grilled prawns",
+    "price": 150000,
+    "img": "SEASIDE-HERB-PASTA.webp"
+   }
+  ]
+ },
+ {
+  "slug": "omnivore-specials",
+  "short": "Omnivore Specials",
+  "title": "Omnivore Specials",
+  "dishes": [
+   {
+    "id": "omnivore-specials-bounty-of-the-sea-platter",
+    "name": "Bounty of the Sea Platter",
+    "desc": "Grilled assorted seafood, king prawns, baby octopus, squid, barramundi, tuna, served with sautéed garlic baby potato chats, sweet corn cobs, assorted vegetables, tomato sambal, BBQ sauce & dabu dabu sauce",
+    "price": 275000,
+    "img": "BOUNTY-OF-THE-SEA-PLATTER.webp"
+   },
+   {
+    "id": "omnivore-specials-barramundi-steak",
+    "name": "Barramundi Steak",
+    "desc": "Grilled barramundi fish fillet, garlic mashed potato, seared broccoli & miso dressing",
+    "price": 155000,
+    "img": "Barramundi-Steak.webp"
+   },
+   {
+    "id": "omnivore-specials-probiotic-chicken",
+    "name": "Probiotic Chicken",
+    "desc": "Probiotic chicken breast, quinoa, tomato cherry, avocado, edamame, red grape, mix greens, fresh herbs served with orange miso curry dressing",
+    "price": 165000,
+    "img": "Probiotic-Chicken.webp"
+   },
+   {
+    "id": "omnivore-specials-pro-chick-power-roejak",
+    "name": "Pro-Chick Power Roejak",
+    "desc": "Probiotic chicken leg, sautéed mushroom, spinach, tomato cherry, broccoli cauliflower, yellow rice served with homemade East Java rujak sauce",
+    "price": 165000,
+    "img": "PRO-CHICK-POWER-ROEJAK.webp"
+   },
+   {
+    "id": "omnivore-specials-paella-seafood",
+    "name": "Paella Seafood",
+    "desc": "Spanish-style paella rice, prawns, squid & tuna",
+    "price": 150000,
+    "img": "PAELLA-SEAFOOD.webp"
+   },
+   {
+    "id": "omnivore-specials-tuna-cintamani",
+    "name": "Tuna Cintamani",
+    "desc": "Grilled tuna loin, spiced mango coriander salsa, cauliflower fried rice, tangerine reduction & chili cashew sauce",
+    "price": 140000,
+    "img": "Tuna-Cintamani.webp"
+   },
+   {
+    "id": "omnivore-specials-sate-ayam-gurih",
+    "name": "Sate Ayam Gurih",
+    "desc": "Chicken sate, peanut sauce, chili soy, purple potato rice & crudites",
+    "price": 110000,
+    "img": "Sate-Ayam-Gurih.webp"
+   },
+   {
+    "id": "omnivore-specials-midley-jerk-chicken-mango",
+    "name": "Midley Jerk Chicken & Mango",
+    "desc": "Grilled breast chicken in homemade Jamaican jerk zests, lentil, yoghurt & mango chutney",
+    "price": 125000,
+    "img": "Midley-Jerk-Chicken-Mango.webp"
+   },
+   {
+    "id": "omnivore-specials-thai-red-curry",
+    "name": "Thai Red Curry",
+    "desc": "Braised fish, prawn, squid, eggplant, green bean in red curry coconut sauce",
+    "price": 130000,
+    "img": "Thai-Red-Curry.webp"
+   },
+   {
+    "id": "omnivore-specials-red-chili-chicken",
+    "name": "Red Chili Chicken",
+    "desc": "Stir fry chicken fillet, red chili tomato sauce, steamed rice & sautéed vegetables",
+    "price": 120000,
+    "img": "Red-Chili-Chicken.webp"
+   }
+  ]
+ },
+ {
+  "slug": "sweets",
+  "short": "Sweets",
+  "title": "Sweetest Things",
+  "dishes": [
+   {
+    "id": "sweets-vegan-cheesecake",
+    "name": "Vegan Cheesecake",
+    "desc": "Vegan cheesecake, blueberry & mango mint salsa",
+    "price": 62000,
+    "img": "VEGAN-CHEESECAKE.webp"
+   },
+   {
+    "id": "sweets-coco-lime-pie",
+    "name": "Coco Lime Pie",
+    "desc": "Special baked key lime pie, strawberry, crumble, mango & strawberry coulis",
+    "price": 60000,
+    "img": "COCO-LIME-PIE.webp"
+   },
+   {
+    "id": "sweets-apple-pie",
+    "name": "Apple Pie",
+    "desc": "Caramelized green apple, brown sugar, cinnamon & vanilla ice cream",
+    "price": 54000,
+    "img": "APPLE-PIE.webp"
+   },
+   {
+    "id": "sweets-chocolate-fudge-brownies",
+    "name": "Chocolate Fudge Brownies",
+    "desc": "A classic chocolate & cashew brownie, fruit coulis & vanilla ice cream",
+    "price": 58000,
+    "img": "Chocolate-Fudge-Brownies.webp"
+   },
+   {
+    "id": "sweets-coconut-pancake",
+    "name": "Coconut Pancake",
+    "desc": "A local coconut pancake, palm sugar syrup & fruit salad",
+    "price": 48000,
+    "img": "COCONUT-PANCAKE.webp"
+   },
+   {
+    "id": "sweets-herb-library-banana-surprise",
+    "name": "Herb Library Banana Surprise",
+    "desc": "Grilled caramelized banana, coconut crepe, banana crackers, cashew praline with egg, custard & vanilla ice cream",
+    "price": 48000,
+    "img": "HERB-LIBRARY-BANANA-SUPRISE.webp"
+   }
+  ]
+ },
+ {
+  "slug": "smoothie-bowls",
+  "short": "Smoothie Bowls",
+  "title": "Heavenly Smoothie Bowls",
+  "dishes": [
+   {
+    "id": "smoothie-bowls-prosperity-in-a-bowl",
+    "name": "Prosperity in a Bowl",
+    "desc": "Mango, banana based smoothie topped with granola & sliced tropical fruit",
+    "price": 70000,
+    "img": "PROSPERITY-IN-A-BOWL.webp"
+   },
+   {
+    "id": "smoothie-bowls-guru-bowl-favourite",
+    "name": "Guru Bowl Favourite",
+    "desc": "Dragon fruit, banana, strawberry smoothie with granola, raisin, goji & chia seeds",
+    "price": 75000,
+    "img": "GURU-BOWL-FAVOURITE.webp"
+   },
+   {
+    "id": "smoothie-bowls-a-healing-purple-rain",
+    "name": "A Healing Purple Rain",
+    "desc": "Berry banana based smoothies, dressed with granola & tropical fruit",
+    "price": 85000,
+    "img": "A-HEALING-PURPLE-RAIN.webp"
+   },
+   {
+    "id": "smoothie-bowls-super-acai-berry-bowl",
+    "name": "Super Acai Berry Bowl",
+    "desc": "Blending acai puree, frozen berry, banana, protein powder & top with granola",
+    "price": 85000,
+    "img": "SUPER-ACAI-BERRY-BOWL.webp"
+   },
+   {
+    "id": "smoothie-bowls-velvety-peanut-butter",
+    "name": "Velvety Peanut Butter",
+    "desc": "Banana & peanut butter smoothie topped with mixed fresh fruit & house made granola",
+    "price": 75000,
+    "img": "VELVETY-PEANUT-BUTTER.webp"
+   }
+  ]
+ },
+ {
+  "slug": "healthy-drinks",
+  "short": "Healthy Drinks",
+  "title": "Healthy Drinks",
+  "dishes": [
+   {
+    "id": "healthy-drinks-popeye",
+    "name": "Popeye",
+    "desc": "Mango, banana, passion fruit, spinach, soy milk, flaxseed & raw honey",
+    "price": 50000,
+    "img": "POPEYE.webp"
+   },
+   {
+    "id": "healthy-drinks-healthy-beautiful",
+    "name": "Healthy & Beautiful",
+    "desc": "Banana, spinach, moringa leaves, coconut water, orange juice & spirulina",
+    "price": 52000,
+    "img": "HEALTHY-BEAUTIFUL.webp"
+   },
+   {
+    "id": "healthy-drinks-burn-belly-fat",
+    "name": "Burn Belly Fat",
+    "desc": "Banana, pineapple, spinach, soy milk, chia seeds, goji berries",
+    "price": 48000,
+    "img": "BURN-BELLY-FAT.webp"
+   },
+   {
+    "id": "healthy-drinks-fever-reducer",
+    "name": "Fever Reducer",
+    "desc": "Pineapple, lemongrass, mint leaf, lime & coconut water",
+    "price": 48000,
+    "img": "Fiver-Reducer.webp"
+   },
+   {
+    "id": "healthy-drinks-golden-protein",
+    "name": "Golden Protein",
+    "desc": "Bali tangerines, banana, cashew nut, turmeric, honey, chia seeds & bee pollen",
+    "price": 56000,
+    "img": "GOLDEN-PROTEIN.webp"
+   },
+   {
+    "id": "healthy-drinks-boost-my-immune",
+    "name": "Boost my Immune",
+    "desc": "Coconut milk, turmeric, ginger, cinnamon, papaya & pineapple",
+    "price": 47000,
+    "img": "BOOST-MY-IMMUNE.webp"
+   },
+   {
+    "id": "healthy-drinks-blood-moon",
+    "name": "Blood Moon",
+    "desc": "Watermelon, basil, lemongrass, lime & kecicang",
+    "price": 47000,
+    "img": "BLOOD-MOON.webp"
+   },
+   {
+    "id": "healthy-drinks-strawberry-blondie",
+    "name": "Strawberry Blondie",
+    "desc": "Strawberries, pineapple, banana, beetroot, turmeric, cinnamon & vanilla",
+    "price": 54000,
+    "img": "STRAWBERRY-BLONDIE.webp"
+   },
+   {
+    "id": "healthy-drinks-cleanser",
+    "name": "Cleanser",
+    "desc": "Apple, cucumber, coriander, beets, lime & ginger",
+    "price": 52000,
+    "img": "CLEANSER.webp"
+   },
+   {
+    "id": "healthy-drinks-healing-roots",
+    "name": "Healing Roots",
+    "desc": "Healing jamu: coconut water, ginger, turmeric, lime tamarind, black pepper & vegan honey",
+    "price": 49000,
+    "img": "HEALING-ROOTS.webp"
+   },
+   {
+    "id": "healthy-drinks-jamu-ubud",
+    "name": "Jamu Ubud",
+    "desc": "Energizing jamu: ginger, rosella blossom & dragon fruit",
+    "price": 50000,
+    "img": "JAMU-UBUD.webp"
+   },
+   {
+    "id": "healthy-drinks-red-for-health",
+    "name": "Red for Health",
+    "desc": "Beet, watermelon, lemon, pineapple",
+    "price": 48000,
+    "img": "RED-FOR-HEALTH.webp"
+   },
+   {
+    "id": "healthy-drinks-green-ocean",
+    "name": "Green Ocean",
+    "desc": "Spirulina, apple, ginger, lime, coconut water",
+    "price": 48000,
+    "img": "GREEN-OCEAN.webp"
+   },
+   {
+    "id": "healthy-drinks-super-green",
+    "name": "Super Green",
+    "desc": "Apple, cucumber, lemon, kale, ginger",
+    "price": 58000,
+    "img": "SUPER-GREEN.webp"
+   },
+   {
+    "id": "healthy-drinks-healthy-in-bucket",
+    "name": "Healthy in Bucket",
+    "desc": "Choose four from the menu and mix as you wish",
+    "price": 147000,
+    "img": "HEALTHY-IN-BUCKET.webp"
+   },
+   {
+    "id": "healthy-drinks-protein-berry-smoothies",
+    "name": "Protein Berry Smoothies",
+    "desc": "SYNTHA-6, blueberries, raspberries & strawberry",
+    "price": 74000,
+    "img": "Protein-Berry-Smoothies.webp"
+   },
+   {
+    "id": "healthy-drinks-protein-booster",
+    "name": "Protein Booster",
+    "desc": "SYNTHA-6, banana, almond, dates, bee pollen, milk & honey",
+    "price": 74000,
+    "img": "Protein-Booster.webp"
+   },
+   {
+    "id": "healthy-drinks-goji-ubudian",
+    "name": "Goji Ubudian",
+    "desc": "Coconut milk, goji berries, vanilla, banana, ginger, turmeric & bee pollen",
+    "price": 56000,
+    "img": "Goji-Ubudian.webp"
+   },
+   {
+    "id": "healthy-drinks-banana-bee",
+    "name": "Banana Bee",
+    "desc": "Banana, peanut butter, almond, cinnamon, raw honey & bee pollen",
+    "price": 60000,
+    "img": "Banana-Bee.webp"
+   },
+   {
+    "id": "healthy-drinks-chocolate-shake",
+    "name": "Chocolate Shake",
+    "desc": "Cacao, cinnamon, coconut milk, vanilla ice cream",
+    "price": 59000,
+    "img": "Chocolate-Shake.webp"
+   },
+   {
+    "id": "healthy-drinks-golden-brown-caramel",
+    "name": "Golden Brown Caramel",
+    "desc": "Banana, salted caramel, peanut butter, ice cream",
+    "price": 56000,
+    "img": "Protein-Booster.webp"
+   },
+   {
+    "id": "healthy-drinks-lime-squash",
+    "name": "Lime Squash",
+    "desc": "Lime nectar topped with soda water",
+    "price": 42000,
+    "img": "Lime-Squash.webp"
+   },
+   {
+    "id": "healthy-drinks-orange-squash",
+    "name": "Orange Squash",
+    "desc": "Orange nectar topped with soda water",
+    "price": 42000,
+    "img": "Orange-Squash.webp"
+   },
+   {
+    "id": "healthy-drinks-dragon-fruit-squash",
+    "name": "Dragon Fruit Squash",
+    "desc": "Dragon fruit nectar topped with soda water",
+    "price": 42000,
+    "img": "Dragon-Fruit-Squash.webp"
+   },
+   {
+    "id": "healthy-drinks-passion-fruit-squash",
+    "name": "Passion Fruit Squash",
+    "desc": "Passion fruit nectar topped with soda water",
+    "price": 42000,
+    "img": "Passion-Fruit-Sequash.webp"
+   },
+   {
+    "id": "healthy-drinks-ice-matcha",
+    "name": "Ice Matcha",
+    "desc": "Japanese matcha green tea, milk & coconut sugar",
+    "price": 52000,
+    "img": "Ice-Matcha.webp"
+   },
+   {
+    "id": "healthy-drinks-ice-chai-latte",
+    "name": "Ice Chai Latte",
+    "desc": "Coconut cream, espresso & vanilla",
+    "price": 54000,
+    "img": "ICE-CHAI-LATTE.webp"
+   },
+   {
+    "id": "healthy-drinks-frozen-espresso",
+    "name": "Frozen Espresso",
+    "desc": "Served with milk & vanilla",
+    "price": 42000,
+    "img": "Ice-Latte.webp"
+   },
+   {
+    "id": "healthy-drinks-hl-blast",
+    "name": "HL Blast",
+    "desc": "Espresso, cream, milk topped with vanilla ice cream",
+    "price": 47000,
+    "img": "HL-Blast.webp"
+   },
+   {
+    "id": "healthy-drinks-palm-sugar",
+    "name": "Palm Sugar",
+    "desc": "Creamer, palm sugar, cinnamon, milk & cream",
+    "price": 47000,
+    "img": "Palm-Sugar.webp"
+   },
+   {
+    "id": "healthy-drinks-ice-cappuccino",
+    "name": "Ice Cappuccino",
+    "desc": "Single espresso, milk, cinnamon & chocolate powder",
+    "price": 47000,
+    "img": "Ice-Cappucino.webp"
+   },
+   {
+    "id": "healthy-drinks-ice-latte",
+    "name": "Ice Latte",
+    "desc": "Double espresso, milk",
+    "price": 47000,
+    "img": "Ice-Latte.webp"
+   }
+  ]
+ }
+]

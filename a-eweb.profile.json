@@ -1,0 +1,43 @@
+{
+  "site": "herblibraryubud",
+  "originalUrl": "https://www.herblibraryubud.com",
+  "originalDomain": "herblibraryubud.com",
+  "siteType": "single-page",
+  "industry": "restaurant",
+  "fonts": {
+    "logoFont": "Hepta Slab (closest match to the logo lettering)",
+    "allowed": [
+      "Hepta Slab"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#A5CD39",
+      "#5BC3BE"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "sectionsFitOneScreen": "single-page"
+  },
+  "motion": {
+    "scrollAnimations": "rich"
+  },
+  "design": {
+    "primary": "#46 Tactile / Textural UI",
+    "supporting": [
+      "#60 Typography-First Design"
+    ],
+    "layout": [
+      "#68 Modular Design"
+    ],
+    "interaction": [
+      "#71 Micro-interaction-Driven UI"
+    ]
+  }
+}

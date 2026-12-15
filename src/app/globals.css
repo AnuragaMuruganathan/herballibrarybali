@@ -1,0 +1,276 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #06302d;
+  --color-teal-950: #00332f;
+  --color-teal-900: #004743;
+  --color-teal-800: #005d59;
+  --color-teal-700: #00726c;
+  --color-aqua: #5bc3be;
+  --color-aqua-200: #bfe6e2;
+  --color-lime: #a5cd39;
+  --color-lime-200: #d8ea9f;
+  --color-mist: #eaf4f0;
+  --color-paper: #f9fcf9;
+  --font-sans: var(--font-hepta), "Rockwell", "Roboto Slab", serif;
+  --text-nav: 17px;
+  --ease-pull: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --header-h: 72px;
+  --joint: 5px;                          /* gap between tiles inside a section, same as between two books */
+  --air: clamp(36px, 5.2svh, 54px);      /* space above and below a section, so two sections sit twice this apart */
+  --ground: var(--color-mist);           /* what shows around and between the tiles */
+  --pad: clamp(18px, 2.4vw, 40px);       /* breathing room inside a tile */
+  --footer-h: auto;
+}
+
+html {
+  scroll-padding-top: var(--header-h); /* keeps focused items and anchors clear of the sticky header */
+  color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  background: var(--color-teal-900);
+}
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 400;
+  overflow-x: clip;
+  font-variant-numeric: tabular-nums;
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+::selection { background: var(--color-lime); color: var(--color-ink); }
+
+:focus-visible {
+  outline: 3px solid var(--color-lime);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--color-teal-950);
+}
+
+button, a, summary, label { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+button:not(:disabled), summary { cursor: pointer; }
+
+@layer components {
+  /* A section is one framed block of tiles on a light ground. Tiles meet at 5px joints; sections stand apart.
+     One screen still holds exactly one section, its space included. */
+  .board { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--joint); padding: var(--air) var(--pad); overflow: clip; background: var(--ground); outline: none; }
+  .board.last { --ground: var(--color-teal-950); padding: var(--joint) 0 0; }
+  .tile { position: relative; min-width: 0; overflow: clip; }
+  .pad { padding: var(--pad); }
+  @media (min-width: 1024px) {
+    .board { height: calc(100svh - var(--header-h)); min-height: 640px; grid-template-rows: minmax(0, 1fr); }
+    .tile { min-height: 0; }
+  }
+
+  /* Headings use the logo's own contrast: hairline slab, with weight kept for names. */
+  .h1 { font-size: clamp(2.1rem, 4.1vw, 3.9rem); line-height: 1.1; font-weight: 300; letter-spacing: -0.02em; }
+  .h2 { font-size: clamp(1.75rem, 2.5vw, 2.6rem); line-height: 1.16; font-weight: 300; letter-spacing: -0.015em; }
+  .h3 { font-size: clamp(1.15rem, 1.45vw, 1.4rem); line-height: 1.25; font-weight: 650; letter-spacing: -0.01em; }
+
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    min-height: 50px; padding: 10px 22px 11px; border-radius: 4px;
+    font-size: 17px; font-weight: 600; line-height: 1.2; text-align: center;
+    transition: transform 0.18s var(--ease-pull), background-color 0.18s, color 0.18s;
+  }
+  .btn:active { transform: translateY(2px); }
+  .btn-lime { background: var(--color-lime); color: var(--color-ink); }
+  .btn-teal { background: var(--color-teal-900); color: #fff; }
+  .btn-line { border: 2px solid currentColor; padding-block: 8px 9px; }
+  @media (hover: hover) {
+    .btn-lime:hover { background: #bbe04f; }
+    .btn-teal:hover { background: var(--color-teal-700); }
+    .btn-line:hover { background: rgb(255 255 255 / 0.12); }
+    .on-light .btn-line:hover { background: rgb(0 71 67 / 0.08); }
+  }
+
+  .link {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
+    font-weight: 600; background: linear-gradient(currentColor, currentColor) 0 calc(50% + 0.75em) / 100% 2px no-repeat;
+    transition: background-size 0.3s var(--ease-pull);
+  }
+  @media (hover: hover) { .link:hover { background-size: 40% 2px; } }
+
+  .field {
+    width: 100%; min-height: 50px; padding: 10px 14px; border-radius: 4px;
+    border: 2px solid rgb(6 48 45 / 0.35); background: #fff; color: var(--color-ink);
+    font: inherit; font-size: 17px;
+  }
+  .field[type="date"] { padding-inline: 10px 6px; }
+  .field::placeholder { color: #4d6b68; opacity: 1; }
+  .field:hover { border-color: var(--color-teal-700); }
+  .field[aria-invalid="true"] { border-color: #b3261e; }
+
+  /* Variable weight: LIBRARY thin becomes HERB heavy. */
+  .weighty { font-weight: 300; transition: font-weight 0.28s var(--ease-pull); }
+  .weighty.spine { font-weight: 450; }
+  .weighty[data-on="true"], .weighty.spine[data-on="true"] { font-weight: 800; }
+  @media (hover: hover) { .weighty:hover { font-weight: 600; } .weighty[data-on="true"]:hover { font-weight: 800; } }
+}
+
+/* Cloth weave for book covers, spines and the shelf wall: two fine thread directions. */
+.cloth::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+  background-image:
+    repeating-linear-gradient(0deg, rgb(255 255 255 / 0.075) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgb(0 0 0 / 0.06) 0 1px, transparent 1px 3px);
+}
+
+/* ---- Shelf ---- */
+.shelf-wall { overflow-x: clip; }
+.shelf-board { flex: none; height: 44px; background: linear-gradient(#8ed6d1 0 28px, var(--color-aqua) 28px 39px, #2f9a94 39px); }
+.shelf { display: flex; align-items: flex-end; gap: 5px; container-type: size; }
+.book {
+  position: relative; display: flex; flex: 1 1 0; min-width: 0; height: var(--bh, 100%);
+  border-radius: 5px 5px 0 0; overflow: clip; contain: layout paint; background: var(--bg); color: var(--fg);
+  transition: flex-grow 0.62s var(--ease-pull), flex-basis 0.62s var(--ease-pull);
+}
+.book[data-open="true"] { flex: 0 0 calc(30px + min(84cqh, 46cqw)); }
+.book-spine { position: relative; flex: none; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 18px 0 16px; }
+.book[data-open="true"] .book-spine { width: 74px; }
+.book-title { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-size: clamp(17px, 1.55vw, 22px); font-weight: 650; line-height: 1; }
+.book-cover { position: absolute; inset: 0 0 0 74px; opacity: 0; visibility: hidden; transition: opacity 0.3s, visibility 0s 0.3s; }
+.book[data-open="true"] .book-cover { opacity: 1; visibility: visible; transition: opacity 0.3s 0.1s; }
+.book-photo img { transform: scale(1.14); transition: transform 1.1s var(--ease-pull); }
+.book[data-open="true"] .book-photo img { transform: none; }
+
+/* On phones the shelf keeps its upright books and slides sideways. */
+@media (max-width: 899px) {
+  .shelf { overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .shelf::-webkit-scrollbar { display: none; }
+  .book { flex: 1 0 48px; transition: flex-basis 0.5s var(--ease-pull); }
+  .book[data-open="true"] { flex: 9.2 0 min(76vw, 300px); }
+  .book[data-open="true"] .book-spine { width: 48px; }
+  .book-cover { left: 48px; }
+}
+
+/* Real books: three/shelf.ts draws each one behind its button. The HTML keeps the buttons, the links and the caption. */
+.shelf-canvas { position: absolute; inset: -40px 0 0; width: 100%; height: calc(100% + 40px); pointer-events: none; opacity: 0; }
+.shelf-wall[data-solid] .shelf-canvas { opacity: 1; }
+.shelf-wall[data-solid] .shelf-board { visibility: hidden; }
+.shelf-wall[data-solid] .book { background: transparent; contain: none; transition: background-color 0.35s; animation: none; }
+.shelf-wall[data-solid] .book[data-open="true"] { z-index: 1; transition: none; overflow: visible; }
+.shelf-wall[data-solid] .book-spine { opacity: 0; transition: opacity 0.35s; }
+.shelf-wall[data-solid] .book-spine:focus-visible { opacity: 1; transition: none; }
+.shelf-wall[data-solid] .book-spine > *, .shelf-wall[data-solid] .book-spine::before { opacity: 0; transition: opacity 0.35s; }
+.shelf-wall[data-solid] .book[data-open="true"] .book-spine { width: 100%; }
+.shelf-wall[data-solid] .book-cover { inset: auto auto 0 0; width: var(--cap-w); height: 76px; transition: none; }
+.shelf-wall[data-solid] .book-photo { display: none; }
+.shelf-wall[data-solid] .book-cap { height: 100%; padding-block: 4px; }
+.shelf-wall[data-solid] .book:not([data-open="true"]) .book-cap { display: none; }
+
+/* Books rise onto the shelf, middle first. Plain CSS, so they are never drawn, hidden and drawn again. */
+@media (prefers-reduced-motion: no-preference) {
+  .book { animation: book-rise 0.8s cubic-bezier(0.2, 1.25, 0.4, 1) both; animation-delay: calc(var(--i) * 55ms); transform-origin: 0 100%; }
+}
+@keyframes book-rise { from { transform: translateY(104%) rotate(3deg); } }
+
+/* ---- Last section + footer share one screen on desktop ---- */
+@media (min-width: 1024px) {
+  :root { --footer-h: 204px; }
+  .site-footer { height: var(--footer-h); }
+  .board.last { height: calc(100svh - var(--header-h) - var(--footer-h)); min-height: 424px; }
+}
+
+/* ---- Dish cards: photo on the front, ingredients on the back ---- */
+.dishes { display: grid; grid-auto-flow: column; grid-template-rows: repeat(2, 292px); grid-auto-columns: minmax(208px, 1fr); gap: var(--joint); overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none; }
+.dishes::-webkit-scrollbar { display: none; }
+.dishes > li { position: relative; scroll-snap-align: start; min-width: 0; min-height: 0; }
+.dishes[data-odd="true"] > li:last-child { grid-row: span 2; }
+.dishes[data-few="true"] { grid-template-rows: 589px; }
+.dishes[data-few="true"] > li { grid-row: auto !important; }
+@media (min-width: 1024px) {
+  /* Whole cards only: the row ends at the section's margin, so a cut card would look like a mistake. */
+  .dishes { --n: 3; height: 100%; grid-template-rows: repeat(2, minmax(0, 1fr)); grid-auto-columns: minmax(calc((100% - (var(--n) - 1) * var(--joint)) / var(--n)), 1fr); }
+  .dishes[data-few="true"] { grid-template-rows: minmax(0, 1fr); }
+}
+@media (min-width: 1240px) { .dishes { --n: 4; } }
+@media (min-width: 1580px) { .dishes { --n: 5; } }
+@media (min-width: 1840px) { .dishes { --n: 6; } }
+@media (min-width: 2300px) { .dishes { --n: 8; } }
+.flip { display: block; width: 100%; height: 100%; text-align: left; perspective: 1100px; }
+.flip-in { position: relative; display: block; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.55s var(--ease-pull); }
+.flip-face { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: clip; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.flip-back { transform: rotateY(180deg); }
+.flip[aria-expanded="true"] .flip-in { transform: rotateY(180deg); }
+@media (hover: hover) { .flip:hover .flip-in { transform: rotateY(180deg); transition-delay: 0.12s; } }
+.flip:focus-visible { outline-offset: -4px; box-shadow: none; }
+
+/* ---- Ingredients: a drum of names beside a turning table of dishes. Both are real 3D boxes, turned by components/useRotor.ts ---- */
+.drum, .table { position: relative; flex: 1; min-height: 0; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; }
+.drum:active, .table:active { cursor: grabbing; }
+.drum-tilt, .drum-rotor, .table-tilt, .table-rotor, .stand { transform-style: preserve-3d; }
+.drum { --r: min(30svh, 21vw, 370px); --h: calc(var(--r) * 0.19096); --cap: calc(var(--r) * 0.5); perspective: 1400px; }
+.drum-tilt, .drum-rotor { position: absolute; inset: 0; }
+.drum-tilt { left: calc(var(--r) * 0.36); right: calc(var(--r) * -0.06); }
+.drum-tilt { transform: translateZ(calc(var(--r) * -1)) rotateY(-17deg); }
+.drum-rotor { right: var(--cap); }
+.strip { position: absolute; inset-inline: 0; top: calc(50% - var(--h) / 2); height: calc(var(--h) + 0.5px); transform: rotateX(calc(var(--i) * -10.90909deg)) translateZ(var(--r)); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.strip button { position: relative; display: flex; align-items: center; width: 100%; height: 100%; padding-inline: clamp(12px, 1.5vw, 26px); white-space: nowrap; text-align: left; line-height: 1; font-size: min(calc(var(--h) * 0.56), 2.1vw); background: var(--color-lime-200); border-block: 1px solid var(--color-lime); color: var(--color-ink); }
+.strip:nth-child(even) button { background: #cbe283; }
+.strip button[aria-pressed="true"] { background: var(--color-teal-900); color: #fff; }
+.strip button:focus-visible { outline-offset: -4px; }
+.shade { position: absolute; inset: 0; pointer-events: none; background: var(--color-teal-950); opacity: 0; will-change: opacity; }
+.drum-cap { position: absolute; left: 100%; top: 50%; width: calc(var(--r) * 2.006); aspect-ratio: 1; margin: calc(var(--r) * -1.003); border-radius: 50%; transform: rotateY(90deg); display: grid; place-items: center; background: radial-gradient(circle, var(--color-teal-900) 57%, var(--color-lime) 57.4% 59%, var(--color-teal-800) 59.4%); }
+.drum-cap svg { grid-area: 1 / 1; width: 15%; height: auto; color: var(--color-lime); transform: rotate(calc(var(--i) * 60deg)) translateY(-62%); }
+
+.table { --w: min(18vw, 32svh, 400px); --ch: calc(var(--w) * 0.74 + 100px); --r: calc(var(--w) * 1.4); perspective: 1300px; perspective-origin: 50% 20%; }
+.table-tilt { position: absolute; left: 50%; top: calc(50% + var(--ch) * 0.46); width: 0; height: 0; transform: translateZ(calc(var(--r) * -1)) rotateX(-9deg); }
+.table-rotor { position: absolute; width: 0; height: 0; }
+.plate { position: absolute; width: calc(var(--w) * 3.6); aspect-ratio: 1; margin: calc(var(--w) * -1.8); border-radius: 50%; transform: rotateX(90deg); background: radial-gradient(circle, transparent 66%, var(--color-lime) 66.4% 67.4%, transparent 67.8%), repeating-conic-gradient(var(--color-teal-900) 0 22.4deg, var(--color-teal-700) 22.4deg 22.5deg), var(--color-teal-900); }
+.plate.rim { transform: translateY(14px) rotateX(90deg); background: var(--color-teal-950); }
+.stand { position: absolute; left: calc(var(--w) / -2); bottom: 0; width: var(--w); height: var(--ch); transform: rotateY(calc(var(--i) * 45deg)) translateZ(var(--r)); }
+.stand > * { position: absolute; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.stand-front { inset: 0; display: flex; flex-direction: column; transform: translateZ(5px); background: #fff; color: var(--color-ink); overflow: clip; }
+.stand-back { inset: 0; display: grid; place-items: center; transform: rotateY(180deg) translateZ(5px); overflow: clip; }
+.stand-back svg { width: 26%; height: auto; opacity: 0.9; }
+.stand-side { top: 0; bottom: 0; width: 10px; background: #dfe9d5; }
+.stand-side.l { left: -5px; transform: rotateY(-90deg); }
+.stand-side.r { right: -5px; transform: rotateY(90deg); }
+.stand-top { inset-inline: 0; top: -5px; height: 10px; background: #f3f7ea; transform: rotateX(90deg); }
+.dish-text { animation: dish-text 0.5s var(--ease-pull); }
+@keyframes dish-text { from { opacity: 0; transform: translateX(18px); } }
+
+/* Narrow screens: the drum stands upright and turns sideways, three names to a column, so swiping it never fights the page scroll. */
+@media (max-width: 1023px) {
+  .drum { --h: 50px; --cw: 138px; --r: calc(var(--cw) * 1.7031); flex: none; height: 174px; margin-inline: calc(var(--pad) * -1); perspective: 900px; }
+  .drum-tilt { left: 0; right: 0; transform: translateZ(calc(var(--r) * -1)) rotateX(-7deg); }
+  .drum-rotor { right: 0; }
+  .drum-cap { left: 50%; top: calc(50% - var(--h) * 1.5); transform: rotateX(90deg); }
+  .strip { inset-inline: auto; left: calc(50% - var(--cw) / 2); width: calc(var(--cw) + 0.5px); top: calc(50% - var(--h) * 1.5 + var(--h) * var(--row)); transform: rotateY(calc(var(--col) * 32.72727deg)) translateZ(var(--r)); }
+  .strip button { font-size: 18px; border: 1px solid var(--color-lime); }
+  .table { --w: min(48vw, 270px); flex: none; height: calc(var(--ch) + var(--w) * 0.9); margin-inline: calc(var(--pad) * -1); perspective: 1000px; }
+}
+
+/* ---- Photo stage: the next picture closes over the last one like shutter slats ---- */
+.stage { container-type: inline-size; }
+.slat { position: absolute; inset-block: 0; overflow: clip; perspective: 900px; }
+.slat > div { position: absolute; inset: 0; overflow: clip; backface-visibility: hidden; }
+.slat img { position: absolute; top: 0; height: 100%; width: 100cqw; max-width: none; object-fit: cover; }
+
+/* ---- Tickets: a torn-off stub with punched notches ---- */
+.ticket-stub { position: relative; }
+.ticket-stub::before { content: ""; position: absolute; inset: 0 14px auto; border-top: 3px dotted var(--ground); }
+.ticket-stub::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(circle at 0 0, var(--ground) 11px, transparent 12px), radial-gradient(circle at 100% 0, var(--ground) 11px, transparent 12px); }
+
+/* Photos move a little inside their frame while the page scrolls. The overscan keeps the edges covered. */
+.drift { position: absolute; inset: -7% 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; }
+}
+
+/* Dialogs settle into place like a card being laid down. */
+.pop { opacity: 0; transform: translateY(14px); transition: opacity 0.24s, transform 0.3s var(--ease-pull), overlay 0.3s allow-discrete, display 0.3s allow-discrete; }
+.pop[open] { opacity: 1; transform: none; }
+@starting-style { .pop[open] { opacity: 0; transform: translateY(14px); } }
+html:has(dialog[open]) { overflow: hidden; }
+
+/* Cards and slats out of view are skipped by the browser: about a hundred fewer layers to sort on every scrolled frame. */
+.dishes > li, .slat { content-visibility: auto; }

@@ -1,0 +1,57 @@
+{
+ "site": "herblibraryubud",
+ "url": "https://www.herblibraryubud.com",
+ "folder": "D:/AAA/herballibrarybali",
+ "industry": "restaurant",
+ "date": "2026-12-15",
+ "style": {
+  "primary": "#46 Tactile / Textural UI",
+  "supporting": [
+   "#60 Typography-First Design"
+  ],
+  "layout": [
+   "#68 Modular Design"
+  ],
+  "interaction": [
+   "#71 Micro-interaction-Driven UI"
+  ]
+ },
+ "fonts": [
+  "Hepta Slab"
+ ],
+ "palette": [
+  "#A5CD39",
+  "#005D59",
+  "#5BC3BE"
+ ],
+ "hero": "bookshelf of eleven painted spines, one per menu category, rising onto the shelf; pulling a spine opens its cover photo",
+ "sections": [
+  "shelf hero",
+  "menu board of turning dish cards",
+  "ingredient index on lime with fanned card deck",
+  "kitchen film with four fact tiles",
+  "seven-day list with curtain film",
+  "hanging dinner tickets beside daily offers",
+  "slatted experience stage with accordion",
+  "venue checkerboard with group menus",
+  "booking tile beside terrace photo"
+ ],
+ "motifs": [
+  "book spines on a painted shelf",
+  "5px cabinet joints between full-bleed colour tiles",
+  "leaf from the Herb Library offering logo stamped on spines"
+ ],
+ "components": [
+  "Shelf",
+  "MenuBoard",
+  "HerbIndex",
+  "Kitchen",
+  "Events",
+  "Offers",
+  "Experiences",
+  "Celebrations",
+  "Contact"
+ ],
+ "header": "sticky, logo left, section links with sliding lime marker",
+ "footer": "short, deep teal, three groups"
+}
