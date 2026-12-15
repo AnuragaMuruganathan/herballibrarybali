@@ -46,3 +46,6 @@ qa/
 
 /audit/
 *.log
+
+.vercel
+.env*
